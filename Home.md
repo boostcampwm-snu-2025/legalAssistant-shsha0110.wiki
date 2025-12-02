@@ -29,4 +29,4 @@
 * **주거/금융 계약 (Sub Feature):** 입력 폼 대신 **Text Analysis(계약서 검토)** 방식을 통해, 범용적인 AI 법률 조언 기능 제공 (개발 효율성 제고).
 
 ## 6. 스케치
-<img width="2816" height="1536" alt="Gemini_Generated_Image_bkae8sbkae8sbkae" src="https://github.com/user-attachments/assets/c52c136c-75a4-4806-a73a-1c2b4d72ce20" />
+<img alt="Gemini_Generated_Image_bkae8sbkae8sbkae" src="https://github.com/user-attachments/assets/c52c136c-75a4-4806-a73a-1c2b4d72ce20" />
